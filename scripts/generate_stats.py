@@ -71,6 +71,8 @@ def collect(cfg: dict) -> dict:
         top.append(("Other", other))
     return {
         "repos": len(repos),
+        # أسماء المستودعات المحتسبة (كلها عامة) لشفافية الأرقام
+        "repo_names": sorted(r["name"] for r in repos),
         "stars": sum(r.get("stargazers_count", 0) for r in repos),
         "releases": releases,
         "languages": len(code),
