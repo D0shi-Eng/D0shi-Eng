@@ -9,5 +9,8 @@
     "AI-Engineering-Skills",
     "Pure-Data",
     "precision-enforcer-for-claude-code"
+  ],
+  "exclude_repos": [
+    "profile"
   ]
 }

@@ -48,9 +48,11 @@ def discover_repos(cfg: dict) -> list[dict]:
     listing = gh(f"users/{user}/repos?per_page=100&type=owner")
     if listing is None:
         listing = [r for name in cfg["fallback_repos"] if (r := gh(f"repos/{user}/{name}"))]
+    # مستودعات مستبعدة صراحةً (مثل مستودع فارغ لا يمثل مشروعاً)
+    excluded = {n.lower() for n in cfg.get("exclude_repos", [])} | {user.lower()}
     return [r for r in listing
             if not r.get("fork") and not r.get("private") and not r.get("archived")
-            and r["name"].lower() != user.lower()]
+            and r["name"].lower() not in excluded]
 
 
 def collect(cfg: dict) -> dict:
