@@ -1,0 +1,13 @@
+{
+  "github_user": "D0shi-Eng",
+  "fallback_repos": [
+    "ANA-ECC",
+    "LLM-Performance",
+    "AgentBridge",
+    "Context_Vault",
+    "Nexus1",
+    "AI-Engineering-Skills",
+    "Pure-Data",
+    "precision-enforcer-for-claude-code"
+  ]
+}

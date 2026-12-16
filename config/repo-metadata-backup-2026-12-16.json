@@ -1,0 +1,130 @@
+{
+  "ANA-ECC": {
+    "description": "ANA-ECC v0.4 — Bipolar Atomic Memory: learning without growing the active model. K-DNA, crash-safe migration, hierarchical routing; frozen Llama-3.2 1B/3B reaches 99.6% on 2,280 new facts (Δθ=0). EN/AR papers, code, 17 tests, E12–E21 | ذاكرة ذرية ثنائية القطب: تعلّم دون تضخيم النموذج النشط",
+    "homepage": null,
+    "topics": [
+      "continual-learning",
+      "fault-localization",
+      "knowledge-editing",
+      "llm",
+      "machine-learning",
+      "neural-architecture",
+      "neuro-symbolic",
+      "rag",
+      "research-paper"
+    ]
+  },
+  "LLM-Performance": {
+    "description": "Windows studio to run, monitor, fairly benchmark and auto-tune local LLMs on NVIDIA GPUs, with reversible system control and a gaming mode | استوديو ويندوز لتشغيل النماذج المحلية ومراقبتها وقياسها بعدل وضبطها",
+    "homepage": null,
+    "topics": [
+      "benchmark",
+      "fastapi",
+      "gguf",
+      "llama-cpp",
+      "llm",
+      "local-llm",
+      "nvidia",
+      "react",
+      "windows"
+    ]
+  },
+  "AgentBridge": {
+    "description": "AgentBridge يحوّل مواصفات OpenAPI إلى خوادم MCP قابلة للمراجعة بفحوص أمنية معزولة وشهادة موقعة | Turns OpenAPI specs into reviewable MCP servers with isolated security checks and a signed certificate",
+    "homepage": null,
+    "topics": [
+      "ai-agents",
+      "api-security",
+      "code-generation",
+      "fastify",
+      "mcp",
+      "model-context-protocol",
+      "nextjs",
+      "openapi",
+      "self-hosted",
+      "typescript"
+    ]
+  },
+  "Context_Vault": {
+    "description": "Local-first MCP server giving AI clients capability-scoped, evidence-preserving access to authorized workspace files — content-free inspection, bounded retrieval, SHA-256 integrity verification, zero network surface.",
+    "homepage": "",
+    "topics": [
+      "clean-architecture",
+      "local-first",
+      "mcp",
+      "model-context-protocol",
+      "security",
+      "source-inspection",
+      "stdio",
+      "typescript"
+    ]
+  },
+  "Nexus1": {
+    "description": "NEXUS — منصة سطح مكتب لإدارة الحوكمة والالتزامات والأدلة والموافقات | Local-first governance, obligations, evidence & approvals desktop platform. Tauri 2 · Rust · React · SQLite · Apache-2.0.",
+    "homepage": null,
+    "topics": [
+      "audit",
+      "compliance",
+      "desktop-app",
+      "governance",
+      "local-first",
+      "open-source",
+      "react",
+      "risk-management",
+      "rust",
+      "sqlite",
+      "tauri",
+      "typescript"
+    ]
+  },
+  "AI-Engineering-Skills": {
+    "description": "300 evaluated Agent Skills for Claude across 15 engineering domains (software, AI/LLM, agents & MCP, security, hardware, research, media, business). Trigger accuracy 60/60 held-out · task quality 86%→99%. English + العربية.",
+    "homepage": null,
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-engineering",
+      "anthropic",
+      "arabic",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "llm",
+      "mcp",
+      "prompt-engineering",
+      "skills"
+    ]
+  },
+  "Pure-Data": {
+    "description": "Provenance-aware data platform: 189 official sources for code, software engineering, AI agents, MCP, security, math and science — downloaded, verified (sha256 + revision), deduplicated, decontaminated and exported as JSONL/Parquet/knowledge atoms.",
+    "homepage": "",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "code-datasets",
+      "cybersecurity",
+      "data-pipeline",
+      "data-provenance",
+      "datasets",
+      "decontamination",
+      "deduplication",
+      "huggingface",
+      "knowledge-graph",
+      "llm-training-data",
+      "mcp",
+      "python",
+      "tool-calling"
+    ]
+  },
+  "precision-enforcer-for-claude-code": {
+    "description": "Defense-in-depth Claude Code plugin that enforces concise, evidence-preserving responses via a forced output style, per-turn policy reinforcement, and a deterministic local Stop gate. Zero dependencies, no network.",
+    "homepage": "",
+    "topics": [
+      "claude-code-plugin",
+      "developer-tools-ai-agent",
+      "hooks-api-react",
+      "llm",
+      "output-styles"
+    ]
+  }
+}

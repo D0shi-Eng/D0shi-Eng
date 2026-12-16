@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="t d">
+  <title id="t">ANA-ECC v0.4 results on a frozen 1B model</title>
+  <desc id="d">E17: closed-book 0.0%, flat RAG 31.9%, ANA-ECC 70.2%, ANA-ECC with verification cell 99.6%. E20 two-hop: flat RAG 1.7%, ANA-ECC 87.0%, with verification cell 99.7%.</desc>
+  <rect x="0.5" y="0.5" width="999" height="499" rx="14" fill="#0B1630" stroke="#1A2B55"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <text x="40" y="56" font-size="17" font-weight="600" fill="#F5F8FF">E17 · Acquiring new knowledge</text>
+  <text x="40" y="78" font-size="13" fill="#9FB2D6">Frozen Llama-3.2-1B (Δθ = 0), 2,280 invented facts — single-hop accuracy</text>
+  <line x1="280.0" y1="92" x2="280.0" y2="250" stroke="#1A2B55" stroke-width="1"/>
+  <line x1="560.0" y1="92" x2="560.0" y2="250" stroke="#1A2B55" stroke-width="1"/>
+  <line x1="840.0" y1="92" x2="840.0" y2="250" stroke="#1A2B55" stroke-width="1"/>
+  <text x="264" y="116.0" text-anchor="end" font-size="14" font-weight="400" fill="#F5F8FF">Closed-book</text>
+  <line x1="280" y1="98" x2="280" y2="124" stroke="#64748B" stroke-width="2"/>
+  <text x="290.0" y="116.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="400" fill="#F5F8FF">0.0%</text>
+  <text x="264" y="156.0" text-anchor="end" font-size="14" font-weight="400" fill="#F5F8FF">Flat RAG</text>
+  <path d="M280,138 h174.6 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-174.6 z" fill="#64748B"/>
+  <text x="468.6" y="156.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="400" fill="#F5F8FF">31.9%</text>
+  <text x="264" y="196.0" text-anchor="end" font-size="14" font-weight="600" fill="#F5F8FF">ANA-ECC</text>
+  <path d="M280,178 h389.1 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-389.1 z" fill="#3B8CFF"/>
+  <text x="683.1" y="196.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="600" fill="#F5F8FF">70.2%</text>
+  <text x="264" y="236.0" text-anchor="end" font-size="14" font-weight="600" fill="#F5F8FF">ANA-ECC + verification cell</text>
+  <path d="M280,218 h553.8 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-553.8 z" fill="#3B8CFF"/>
+  <text x="847.8" y="236.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="600" fill="#F5F8FF">99.6%</text>
+  <text x="40" y="286" font-size="17" font-weight="600" fill="#F5F8FF">E20 · Two-hop questions</text>
+  <text x="40" y="308" font-size="13" fill="#9FB2D6">Same frozen 1B reader — accuracy on two-hop questions</text>
+  <line x1="280.0" y1="322" x2="280.0" y2="440" stroke="#1A2B55" stroke-width="1"/>
+  <line x1="560.0" y1="322" x2="560.0" y2="440" stroke="#1A2B55" stroke-width="1"/>
+  <line x1="840.0" y1="322" x2="840.0" y2="440" stroke="#1A2B55" stroke-width="1"/>
+  <text x="264" y="346.0" text-anchor="end" font-size="14" font-weight="400" fill="#F5F8FF">Flat RAG</text>
+  <path d="M280,328 h5.5 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-5.5 z" fill="#64748B"/>
+  <text x="299.5" y="346.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="400" fill="#F5F8FF">1.7%</text>
+  <text x="264" y="386.0" text-anchor="end" font-size="14" font-weight="600" fill="#F5F8FF">ANA-ECC</text>
+  <path d="M280,368 h483.2 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-483.2 z" fill="#3B8CFF"/>
+  <text x="777.2" y="386.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="600" fill="#F5F8FF">87.0%</text>
+  <text x="264" y="426.0" text-anchor="end" font-size="14" font-weight="600" fill="#F5F8FF">ANA-ECC + verification cell</text>
+  <path d="M280,408 h554.3 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-554.3 z" fill="#3B8CFF"/>
+  <text x="848.3" y="426.0" font-size="14" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-weight="600" fill="#F5F8FF">99.7%</text>
+  <text x="40" y="482" font-size="12" fill="#9FB2D6">Mean of 3 seeds · source: ANA-ECC/v0.4/results/v04_llm.json · the verification cell's gain belongs to the system, not the 1B reader alone</text>
+  </g>
+</svg>
