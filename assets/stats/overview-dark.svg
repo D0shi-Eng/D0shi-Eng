@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
   <title id="t">GitHub activity overview</title>
-  <desc id="d">8 public original repositories, 6 stars, 4 releases. Languages: TypeScript 52.1%, Rust 27.8%, Python 14.0%, JavaScript 4.8%, PowerShell 1.0%, PLpgSQL 0.2%</desc>
+  <desc id="d">9 public original repositories, 5 stars, 11 releases. Languages: TypeScript 55.4%, Rust 24.5%, Python 12.3%, JavaScript 6.6%, PowerShell 1.0%, PLpgSQL 0.2%</desc>
   <rect x="0.5" y="0.5" width="999" height="299" rx="14" fill="#0B1630" stroke="#1A2B55"/>
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <rect x="32" y="36" width="184" height="96" rx="10" fill="#16264A"/>
-  <text x="50" y="88" font-size="34" font-weight="700" fill="#F5F8FF">8</text>
+  <text x="50" y="88" font-size="34" font-weight="700" fill="#F5F8FF">9</text>
   <text x="50" y="114" font-size="13" fill="#9FB2D6">Public original repositories</text>
   <rect x="232" y="36" width="184" height="96" rx="10" fill="#16264A"/>
-  <text x="250" y="88" font-size="34" font-weight="700" fill="#F5F8FF">6</text>
+  <text x="250" y="88" font-size="34" font-weight="700" fill="#F5F8FF">5</text>
   <text x="250" y="114" font-size="13" fill="#9FB2D6">Stars</text>
   <rect x="32" y="148" width="184" height="96" rx="10" fill="#16264A"/>
-  <text x="50" y="200" font-size="34" font-weight="700" fill="#F5F8FF">4</text>
+  <text x="50" y="200" font-size="34" font-weight="700" fill="#F5F8FF">11</text>
   <text x="50" y="226" font-size="13" fill="#9FB2D6">Published releases</text>
   <rect x="232" y="148" width="184" height="96" rx="10" fill="#16264A"/>
-  <text x="250" y="200" font-size="34" font-weight="700" fill="#F5F8FF">9</text>
+  <text x="250" y="200" font-size="34" font-weight="700" fill="#F5F8FF">10</text>
   <text x="250" y="226" font-size="13" fill="#9FB2D6">Programming languages</text>
   <text x="464" y="40" font-size="15" font-weight="600" fill="#F5F8FF">Languages by code volume</text>
   <text x="586" y="68" text-anchor="end" font-size="14" fill="#F5F8FF">TypeScript</text>
   <rect x="600" y="56" width="270" height="14" rx="4" fill="#16264A"/>
-  <rect x="600" y="56" width="140.7" height="14" rx="4" fill="#3B8CFF"/>
-  <text x="882" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">52.1%</text>
+  <rect x="600" y="56" width="149.5" height="14" rx="4" fill="#3B8CFF"/>
+  <text x="882" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">55.4%</text>
   <text x="586" y="98" text-anchor="end" font-size="14" fill="#F5F8FF">Rust</text>
   <rect x="600" y="86" width="270" height="14" rx="4" fill="#16264A"/>
-  <rect x="600" y="86" width="75.1" height="14" rx="4" fill="#3B8CFF"/>
-  <text x="882" y="98" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">27.8%</text>
+  <rect x="600" y="86" width="66.0" height="14" rx="4" fill="#3B8CFF"/>
+  <text x="882" y="98" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">24.5%</text>
   <text x="586" y="128" text-anchor="end" font-size="14" fill="#F5F8FF">Python</text>
   <rect x="600" y="116" width="270" height="14" rx="4" fill="#16264A"/>
-  <rect x="600" y="116" width="37.8" height="14" rx="4" fill="#3B8CFF"/>
-  <text x="882" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">14.0%</text>
+  <rect x="600" y="116" width="33.3" height="14" rx="4" fill="#3B8CFF"/>
+  <text x="882" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">12.3%</text>
   <text x="586" y="158" text-anchor="end" font-size="14" fill="#F5F8FF">JavaScript</text>
   <rect x="600" y="146" width="270" height="14" rx="4" fill="#16264A"/>
-  <rect x="600" y="146" width="13.0" height="14" rx="4" fill="#3B8CFF"/>
-  <text x="882" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">4.8%</text>
+  <rect x="600" y="146" width="17.7" height="14" rx="4" fill="#3B8CFF"/>
+  <text x="882" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#F5F8FF">6.6%</text>
   <text x="586" y="188" text-anchor="end" font-size="14" fill="#F5F8FF">PowerShell</text>
   <rect x="600" y="176" width="270" height="14" rx="4" fill="#16264A"/>
   <rect x="600" y="176" width="3.0" height="14" rx="4" fill="#3B8CFF"/>
