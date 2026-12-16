@@ -22,9 +22,11 @@ I design AI architectures and the software systems around them. My background sp
 
 My research centres on **ANA-ECC**, an architecture that separates *what a system knows* from *the part that reasons*: knowledge is kept as small, addressable, versioned and repairable atoms, and the reasoner fetches only what each request needs. Around it I build open-source engineering tools: local-first MCP servers, agent tooling, a governed desktop platform, a provenance-aware data pipeline and a benchmarking studio for local LLMs.
 
+On the application-security side I build **Octopus**, a code-audit desk for AI-written and developer-written code. It treats every detector output as a claim to be verified rather than a finding: claims from independent engines are clustered and pass through verification gates (source check, data-flow trace, independent corroboration, sandboxed execution proof) before anything is reported as confirmed, and the precision/recall of each tier is measured on reference corpora, sealed holdouts and OWASP/Juliet suites.
+
 <div dir="rtl" align="right">
 
-**نبذة:** باحث مستقل في الذكاء الاصطناعي ومهندس معماريات أنظمة برمجية، بخلفية في إلكترونيات الطيران والإلكترونيات والهندسة الميكانيكية. أعمل على معمارية **ANA-ECC** التي تفصل المعرفة عن الجزء الذي يستدل، وأطوّر أدوات مفتوحة المصدر للوكلاء والنماذج المحلية وأمن الأنظمة.
+**نبذة:** باحث مستقل في الذكاء الاصطناعي ومهندس معماريات أنظمة برمجية، بخلفية في إلكترونيات الطيران والإلكترونيات والهندسة الميكانيكية. أعمل على معمارية **ANA-ECC** التي تفصل المعرفة عن الجزء الذي يستدل، وأطوّر أدوات مفتوحة المصدر للوكلاء والنماذج المحلية وأمن الأنظمة، ومنها **أخطبوط (Octopus)** لتدقيق الشيفرة المولّدة بالذكاء الاصطناعي بالأدلة: تحليل ساكن ودلالي وتتبّع تدفق البيانات، وبوابات تحقق تقلّل النتائج الإيجابية الكاذبة، وتنفيذ معزول لإثبات الثغرات.
 
 </div>
 
@@ -89,7 +91,11 @@ Papers are available in English and Arabic under CC BY 4.0. Code, raw results an
 | **Continual learning & knowledge editing** | ANA-ECC: training-free edits, rollback, trace-based fault localisation, LoRA reader study |
 | **AI agents & the Model Context Protocol** | AgentBridge (OpenAPI → MCP servers), ContextVault (MCP server), 300 agent skills, a Claude Code plugin |
 | **Systems architecture** | Clean/hexagonal boundaries enforced by scripts in ContextVault; Fastify API, Next.js dashboard and CLI over shared packages in AgentBridge; Rust-enforced authority in NEXUS |
-| **Security engineering** | Capability tokens and fail-closed errors (ContextVault), Ed25519-signed certificates and sandboxed checks (AgentBridge), hash-chained audit and Argon2 (NEXUS), secret scanning (Pure-Data, AI-Engineering-Skills) |
+| **Application security & AI-generated code review** | Octopus: evidence-based audit of AI-written and developer code; model findings must cite inventory files and quote the sink line verbatim before a vote counts |
+| **Static program analysis** | Octopus: lexer plus Tree-sitter syntax trees, cross-file call graph with per-parameter summaries, taint tracking, constant-condition path sensitivity, container and receiver-type modelling |
+| **Vulnerability detection & verification** | Octopus: multi-engine claims clustered by file·line·class, four verification gates, Docker execution proofs for JS/Python classes, measured precision/recall per tier |
+| **Software supply chain security** | Octopus: CycloneDX 1.5 SBOM, osv-scanner and npm audit advisories, gitleaks with redaction, SHA-256-verified release installers; Pure-Data: pinned and hashed sources |
+| **Security engineering** | Capability tokens and fail-closed errors (ContextVault), Ed25519-signed certificates and sandboxed checks (AgentBridge), hash-chained audit and Argon2 (NEXUS), secret scanning (Pure-Data, AI-Engineering-Skills), network-less, capability-dropped, read-only Docker sandbox and a sandboxed Electron renderer (Octopus) |
 | **Local LLM infrastructure & GPU performance** | LLM Performance Studio: llama.cpp supervision, VRAM estimation, statistically guarded benchmarks, auto-tuning, NVML telemetry |
 | **Data engineering & provenance** | Pure-Data: 189 pinned and hashed sources, deduplication, train/eval decontamination, JSONL/Parquet exports |
 | **Developer tooling & automation** | Agent Skills library with trigger and quality evals, Precision Enforcer plugin, PowerShell installers and validators |
@@ -106,6 +112,14 @@ Atomic neural architecture that keeps knowledge outside the reasoner as addressa
 **Stack** — `Python` `NumPy` `PyTorch` `PEFT/LoRA` `Ollama` `Llama-3.2`<br>
 **Status** — v0.4 published on Zenodo · EN/AR papers · CC BY 4.0<br>
 **Evidence** — 17/17 invariant tests pass (verified) · E17 means recomputed from the raw JSON results (verified)
+
+### [Octopus · أخطبوط](https://github.com/D0shi-Eng/Octopus) · Application security
+
+Desktop audit desk for AI-written and developer-written code. Independent engines (524 catalog agents, a semantic data-flow analyzer over Tree-sitter syntax trees and a cross-file call graph, optional semgrep, gitleaks, osv-scanner, npm audit, CodeQL and model agents) emit claims; four gates (source, flow, two independent engines, sandboxed execution proof) decide what is confirmed. Exports SARIF 2.1.0 and a CycloneDX 1.5 SBOM, and proposes reversible patches tested in a network-less Docker container.<br>
+**Domain** — application security, static analysis, AI-generated code verification, supply chain<br>
+**Stack** — `TypeScript` `Electron` `React 19` `Tree-sitter` `Docker` `semgrep` `SARIF` `CycloneDX`<br>
+**Status** — v0.7.0 release · Windows installer (unsigned) and source build · Apache-2.0<br>
+**Evidence** — 345 tests pass and typecheck clean (verified) · reference corpus: confirmed P/R 1.000/0.905, claims 0.955/1.000 (verified) · sealed holdout blind6: confirmed 1.000/0.111, claims 0.706/0.667; OWASP BenchmarkJava claims Youden 0.444 (reported) · confirmed-tier recall stays low by design without a second engine
 
 ### [LLM Performance Studio](https://github.com/D0shi-Eng/LLM-Performance) · Local LLM infrastructure
 
@@ -153,12 +167,13 @@ Local-first Windows desktop platform for obligations, evidence and approvals, wi
 
 | Area | Tools used in public projects |
 |---|---|
-| **Programming languages** | TypeScript · Rust · Python · JavaScript · PowerShell · SQL |
+| **Programming languages** | TypeScript · Rust · Python · JavaScript · Go · PowerShell · SQL |
 | **AI & machine learning** | llama.cpp · Ollama · Hugging Face (Transformers, PEFT/LoRA) · PyTorch · NumPy · GGUF · Model Context Protocol |
 | **Systems & infrastructure** | Docker · PostgreSQL + pgvector · Redis · SQLite · NVML · Windows Job Objects · pnpm workspaces |
 | **Security & cryptography** | Ed25519 signatures · SHA-256 integrity · Argon2 · hash-chained audit logs · capability tokens · secret scanning |
-| **Desktop & web engineering** | Tauri 2 · React · Next.js · Fastify · FastAPI · Vite · pywebview / WebView2 |
-| **Developer tools & testing** | Vitest · pytest · Stryker mutation testing · ESLint · uv · GitHub Actions · Claude Code plugins |
+| **Application security & analysis** | Tree-sitter · taint/data-flow analysis · semgrep · CodeQL (SARIF import) · gitleaks · osv-scanner · npm audit · SARIF 2.1.0 · CycloneDX 1.5 SBOM · OWASP Benchmark · Juliet |
+| **Desktop & web engineering** | Tauri 2 · Electron · React · Next.js · Fastify · FastAPI · Vite · Tailwind CSS · pywebview / WebView2 |
+| **Developer tools & testing** | Vitest · pytest · Stryker mutation testing · ESLint · uv · electron-builder · GitHub Actions · Claude Code plugins |
 
 ## GitHub Analytics
 

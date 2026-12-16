@@ -2,6 +2,7 @@
   "github_user": "D0shi-Eng",
   "fallback_repos": [
     "ANA-ECC",
+    "Octopus",
     "LLM-Performance",
     "AgentBridge",
     "Context_Vault",
