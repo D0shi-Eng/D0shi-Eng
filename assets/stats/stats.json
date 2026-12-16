@@ -1,5 +1,5 @@
 {
-  "repos": 9,
+  "repos": 8,
   "repo_names": [
     "AI-Engineering-Skills",
     "ANA-ECC",
@@ -8,8 +8,7 @@
     "LLM-Performance",
     "Nexus1",
     "Pure-Data",
-    "precision-enforcer-for-claude-code",
-    "profile"
+    "precision-enforcer-for-claude-code"
   ],
   "stars": 6,
   "releases": 4,
