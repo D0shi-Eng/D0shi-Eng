@@ -1,5 +1,16 @@
 {
   "repos": 9,
+  "repo_names": [
+    "AI-Engineering-Skills",
+    "ANA-ECC",
+    "AgentBridge",
+    "Context_Vault",
+    "LLM-Performance",
+    "Nexus1",
+    "Pure-Data",
+    "precision-enforcer-for-claude-code",
+    "profile"
+  ],
   "stars": 6,
   "releases": 4,
   "languages": 9,
