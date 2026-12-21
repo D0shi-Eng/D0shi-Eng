@@ -1,5 +1,5 @@
 {
-  "repos": 9,
+  "repos": 10,
   "repo_names": [
     "AI-Engineering-Skills",
     "ANA-ECC",
@@ -8,37 +8,38 @@
     "LLM-Performance",
     "Nexus1",
     "Octopus",
+    "POLARIS1",
     "Pure-Data",
     "precision-enforcer-for-claude-code"
   ],
-  "stars": 5,
+  "stars": 6,
   "releases": 11,
   "languages": 10,
   "top": [
     [
       "TypeScript",
-      55.36951094996141
+      55.571323781834636
     ],
     [
       "Rust",
-      24.451366333290455
+      35.08088847688229
     ],
     [
       "Python",
-      12.342483759969127
+      5.53229447042486
     ],
     [
       "JavaScript",
-      6.565454560072035
+      3.0929085685001154
     ],
     [
       "PowerShell",
-      1.0344377090301002
+      0.6059995185808222
     ],
     [
       "PLpgSQL",
-      0.1652945716490867
+      0.06695740433564662
     ]
   ],
-  "date": "2026-12-16"
+  "date": "2026-12-21"
 }
