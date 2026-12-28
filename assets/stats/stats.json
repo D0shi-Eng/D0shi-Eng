@@ -1,45 +1,47 @@
 {
-  "repos": 10,
+  "repos": 12,
   "repo_names": [
     "AI-Engineering-Skills",
+    "AI-Learning-From-Scratch",
     "ANA-ECC",
     "AgentBridge",
     "Context_Vault",
     "LLM-Performance",
+    "NETRON-AI",
     "Nexus1",
     "Octopus",
     "POLARIS1",
     "Pure-Data",
     "precision-enforcer-for-claude-code"
   ],
-  "stars": 6,
-  "releases": 11,
-  "languages": 10,
+  "stars": 8,
+  "releases": 12,
+  "languages": 11,
   "top": [
     [
       "TypeScript",
-      55.571323781834636
+      52.67397792224301
     ],
     [
       "Rust",
-      35.08088847688229
+      38.193015947296566
     ],
     [
       "Python",
-      5.53229447042486
+      5.547956069470802
     ],
     [
       "JavaScript",
-      3.0929085685001154
+      2.8843836935527234
     ],
     [
       "PowerShell",
-      0.6059995185808222
+      0.5920549622831756
     ],
     [
       "PLpgSQL",
-      0.06695740433564662
+      0.06167582917205224
     ]
   ],
-  "date": "2026-12-21"
+  "date": "2026-12-28"
 }
