@@ -9,7 +9,10 @@
     "Nexus1",
     "AI-Engineering-Skills",
     "Pure-Data",
-    "precision-enforcer-for-claude-code"
+    "precision-enforcer-for-claude-code",
+    "POLARIS1",
+    "NETRON-AI",
+    "AI-Learning-From-Scratch"
   ],
   "exclude_repos": [
     "profile"

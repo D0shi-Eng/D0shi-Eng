@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="184" viewBox="0 0 410 184" role="img" aria-labelledby="t d">
+  <title id="t">NEXUS</title>
+  <desc id="d">A desktop platform for obligations, evidence and approvals, with a tamper-evident audit trail enforced in Rust.</desc>
+  <rect x="0.5" y="0.5" width="409" height="175" rx="12" fill="#FFFFFF" stroke="#D5E1F7"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect x="20" y="20" width="40" height="40" rx="10" fill="#2563EB" fill-opacity="0.14"/>
+  <g transform="translate(29 29) scale(0.917)" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18" /> <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /> <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /> <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /> <path d="M7 21h10" /></g>
+  <text x="74" y="37" font-size="18" font-weight="700" fill="#0A1A3F">NEXUS</text>
+  <text x="74" y="56" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#2563EB">GOVERNANCE</text>
+  <text x="20" y="88" font-size="13.5" fill="#3D5180">A desktop platform for obligations, evidence and</text><text x="20" y="107" font-size="13.5" fill="#3D5180">approvals, with a tamper-evident audit trail enforced in</text><text x="20" y="126" font-size="13.5" fill="#3D5180">Rust.</text>
+  <circle cx="26" cy="152.5" r="5.5" fill="#DEA584"/>
+  <text x="38" y="157" font-size="12.5" fill="#3D5180">Rust</text>
+  <rect x="332.0" y="142" width="58.0" height="21" rx="10.5" fill="#2563EB" fill-opacity="0.12"/><text x="361.0" y="156.5" text-anchor="middle" font-size="11.5" fill="#2563EB">SQLite</text><rect x="261.3" y="142" width="64.7" height="21" rx="10.5" fill="#2563EB" fill-opacity="0.12"/><text x="293.6" y="156.5" text-anchor="middle" font-size="11.5" fill="#2563EB">Tauri 2</text>
+  </g>
+</svg>

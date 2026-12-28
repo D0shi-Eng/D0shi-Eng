@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="184" viewBox="0 0 410 184" role="img" aria-labelledby="t d">
+  <title id="t">AI Learning From Scratch</title>
+  <desc id="d">A free AI course in English and Arabic, from your first line of Python to a model you trained yourself.</desc>
+  <rect x="0.5" y="0.5" width="409" height="175" rx="12" fill="#FFFFFF" stroke="#D5E1F7"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect x="20" y="20" width="40" height="40" rx="10" fill="#0891B2" fill-opacity="0.14"/>
+  <g transform="translate(29 29) scale(0.917)" fill="none" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></g>
+  <text x="74" y="37" font-size="18" font-weight="700" fill="#0A1A3F">AI Learning From Scratch</text>
+  <text x="74" y="56" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#0891B2">EDUCATION</text>
+  <text x="20" y="88" font-size="13.5" fill="#3D5180">A free AI course in English and Arabic, from your first</text><text x="20" y="107" font-size="13.5" fill="#3D5180">line of Python to a model you trained yourself.</text>
+  <circle cx="26" cy="152.5" r="5.5" fill="#3572A5"/>
+  <text x="38" y="157" font-size="12.5" fill="#3D5180">Python</text>
+  <rect x="285.3" y="142" width="104.7" height="21" rx="10.5" fill="#0891B2" fill-opacity="0.12"/><text x="337.6" y="156.5" text-anchor="middle" font-size="11.5" fill="#0891B2">600 exercises</text><rect x="187.9" y="142" width="91.4" height="21" rx="10.5" fill="#0891B2" fill-opacity="0.12"/><text x="233.6" y="156.5" text-anchor="middle" font-size="11.5" fill="#0891B2">200 lessons</text>
+  </g>
+</svg>

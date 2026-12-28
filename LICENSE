@@ -25,3 +25,6 @@ Scope: the scripts and the generated assets (banner, figures, stats cards,
 QR code, button, divider) are covered by this license. The Electron AI logo
 (assets/branding/electron-ai-logo.webp) is the Electron AI community's mark and
 is not licensed for reuse.
+Icons in config/icons.json: brand icons from Simple Icons (CC0-1.0; the marks
+belong to their owners), line icons from Lucide (ISC License, Copyright (c)
+2026 Lucide Icons and Contributors).

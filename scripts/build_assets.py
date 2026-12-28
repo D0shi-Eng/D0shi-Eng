@@ -33,6 +33,14 @@ TELEGRAM_URL = "https://t.me/Electron_AI1"
 SANS = "'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
+# عبارات الشعار المتبدّلة
+HERO_LINES = [
+    "Building AI agents that ask before they act",
+    "Separating what a model knows from how it reasons",
+    "Local-first tools, open source, on your own machine",
+    "Teaching AI from scratch, in Arabic and English",
+]
+
 # لوحة الألوان الموحّدة للهوية (داكن / فاتح)
 THEMES = {
     "dark": {
@@ -83,7 +91,7 @@ def neural_lattice(t: dict, x0: int, y0: int, w: int, h: int, seed: int = 7) -> 
     # مسار "نشط" واحد يُبرز كيف يجلب النظام الذرّة المطلوبة فقط
     path_pts = [rng.choice(c) for c in cols]
     d = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in path_pts)
-    active = (f'<path d="{d}" fill="none" stroke="url(#activeGrad)" stroke-width="2.2" '
+    active = (f'<path class="flow" d="{d}" fill="none" stroke="url(#activeGrad)" stroke-width="2.2" '
               f'stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>')
     hot = set(path_pts)
     for c in cols:
@@ -108,12 +116,27 @@ def banner(mode: str) -> str:
              f'stroke-width="1.6" transform="rotate(-14 980 170)" opacity="0.85"/>'
              f'<circle cx="1238" cy="104" r="6" fill="{t["cyan"]}"/>'
              f'<circle cx="1238" cy="104" r="13" fill="{t["cyan"]}" opacity="0.2"/>')
+    # عبارات متبدّلة في الشعار؛ تبقى الأولى ثابتة لمن يفضّل تقليل الحركة
+    cycle = 4 * len(HERO_LINES)
+    rotating = "\n    ".join(
+        f'<text class="r" style="animation-delay:{i * 4 - cycle}s" x="72" y="264" font-size="19" fill="{t["muted"]}">{line}</text>'
+        for i, line in enumerate(HERO_LINES))
     bg_fill = "url(#bgGrad)"
     border = (f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="none" '
               f'stroke="{t["grid"]}"/>') if mode == "light" else ""
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">
   <title id="title">Abdulrahman AL-Doshi — AI Researcher &amp; Software Systems Architect</title>
   <desc id="desc">Knowledge-centric neural architectures, local-first AI infrastructure and secure agent tooling.</desc>
+  <style>
+    .r {{ opacity: 0; animation: swap {cycle}s infinite; }}
+    .flow {{ stroke-dasharray: 10 8; animation: flow 1.6s linear infinite; }}
+    @keyframes swap {{ 0% {{ opacity: 0; }} 3%, {100 / len(HERO_LINES) - 3:.0f}% {{ opacity: 1; }} {100 / len(HERO_LINES):.0f}%, 100% {{ opacity: 0; }} }}
+    @keyframes flow {{ to {{ stroke-dashoffset: -18; }} }}
+    @media (prefers-reduced-motion: reduce) {{
+      .r, .flow {{ animation: none; }}
+      .r:first-of-type {{ opacity: 1; }}
+    }}
+  </style>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{t["bg0"]}"/>
@@ -149,7 +172,7 @@ def banner(mode: str) -> str:
     <text x="70" y="160" font-size="56" font-weight="700" fill="{t["text"]}" letter-spacing="-0.5">Abdulrahman AL-Doshi</text>
     <rect x="72" y="182" width="120" height="3" rx="1.5" fill="url(#ruleGrad)"/>
     <text x="72" y="224" font-size="25" font-weight="600" fill="{t["blue"]}">AI Researcher &amp; Software Systems Architect</text>
-    <text x="72" y="262" font-size="17" fill="{t["muted"]}">Knowledge-centric neural architectures · Local-first AI infrastructure · Secure agent tooling</text>
+    <g>{rotating}</g>
     <text x="72" y="300" font-family="{MONO}" font-size="13" fill="{t["faint"]}">Independent Researcher · Saudi Arabia · ORCID 0009-0005-2211-9517</text>
   </g>
 </svg>
