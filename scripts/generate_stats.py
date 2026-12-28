@@ -86,7 +86,7 @@ def collect(cfg: dict) -> dict:
 def card(mode: str, s: dict) -> str:
     t = THEMES[mode]
     W, H = 1000, 300
-    tiles = [("Public original repositories", s["repos"]), ("Stars", s["stars"]),
+    tiles = [("Public repositories", s["repos"]), ("Stars", s["stars"]),
              ("Published releases", s["releases"]), ("Programming languages", s["languages"])]
     parts = []
     # أربع بطاقات رقمية (شبكة 2×2) على اليسار

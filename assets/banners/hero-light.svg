@@ -1,6 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
   <title id="title">Abdulrahman AL-Doshi — AI Researcher &amp; Software Systems Architect</title>
   <desc id="desc">Knowledge-centric neural architectures, local-first AI infrastructure and secure agent tooling.</desc>
+  <style>
+    .r { opacity: 0; animation: swap 16s infinite; }
+    .flow { stroke-dasharray: 10 8; animation: flow 1.6s linear infinite; }
+    @keyframes swap { 0% { opacity: 0; } 3%, 22% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes flow { to { stroke-dashoffset: -18; } }
+    @media (prefers-reduced-motion: reduce) {
+      .r, .flow { animation: none; }
+      .r:first-of-type { opacity: 1; }
+    }
+  </style>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
@@ -115,7 +125,7 @@
     <line x1="1112.0" y1="197.4" x2="1200.0" y2="197.4" stroke="#2563EB" stroke-opacity="0.13" stroke-width="1"/>
     <line x1="1112.0" y1="224.7" x2="1200.0" y2="170.0" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1"/>
     <line x1="1112.0" y1="224.7" x2="1200.0" y2="197.4" stroke="#2563EB" stroke-opacity="0.25" stroke-width="1"/>
-    <path d="M760.0,115.3 L848.0,252.1 L936.0,115.3 L1024.0,224.7 L1112.0,170.0 L1200.0,142.6" fill="none" stroke="url(#activeGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+    <path class="flow" d="M760.0,115.3 L848.0,252.1 L936.0,115.3 L1024.0,224.7 L1112.0,170.0 L1200.0,142.6" fill="none" stroke="url(#activeGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
     <circle cx="760.0" cy="115.3" r="9" fill="#0891B2" opacity="0.18"/>
     <circle cx="760.0" cy="115.3" r="4.2" fill="#0891B2"/>
     <circle cx="760.0" cy="142.6" r="3.2" fill="#EAF1FF" stroke="#2563EB" stroke-opacity="0.75" stroke-width="1.3"/>
@@ -165,7 +175,10 @@
     <text x="70" y="160" font-size="56" font-weight="700" fill="#0A1A3F" letter-spacing="-0.5">Abdulrahman AL-Doshi</text>
     <rect x="72" y="182" width="120" height="3" rx="1.5" fill="url(#ruleGrad)"/>
     <text x="72" y="224" font-size="25" font-weight="600" fill="#2563EB">AI Researcher &amp; Software Systems Architect</text>
-    <text x="72" y="262" font-size="17" fill="#3D5180">Knowledge-centric neural architectures · Local-first AI infrastructure · Secure agent tooling</text>
+    <g><text class="r" style="animation-delay:-16s" x="72" y="264" font-size="19" fill="#3D5180">Building AI agents that ask before they act</text>
+    <text class="r" style="animation-delay:-12s" x="72" y="264" font-size="19" fill="#3D5180">Separating what a model knows from how it reasons</text>
+    <text class="r" style="animation-delay:-8s" x="72" y="264" font-size="19" fill="#3D5180">Local-first tools, open source, on your own machine</text>
+    <text class="r" style="animation-delay:-4s" x="72" y="264" font-size="19" fill="#3D5180">Teaching AI from scratch, in Arabic and English</text></g>
     <text x="72" y="300" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#7C8DB0">Independent Researcher · Saudi Arabia · ORCID 0009-0005-2211-9517</text>
   </g>
 </svg>

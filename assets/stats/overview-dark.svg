@@ -5,7 +5,7 @@
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <rect x="32" y="36" width="184" height="96" rx="10" fill="#16264A"/>
   <text x="50" y="88" font-size="34" font-weight="700" fill="#F5F8FF">12</text>
-  <text x="50" y="114" font-size="13" fill="#9FB2D6">Public original repositories</text>
+  <text x="50" y="114" font-size="13" fill="#9FB2D6">Public repositories</text>
   <rect x="232" y="36" width="184" height="96" rx="10" fill="#16264A"/>
   <text x="250" y="88" font-size="34" font-weight="700" fill="#F5F8FF">8</text>
   <text x="250" y="114" font-size="13" fill="#9FB2D6">Stars</text>
